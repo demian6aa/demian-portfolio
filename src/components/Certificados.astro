@@ -1,0 +1,42 @@
+---
+
+const CERTIFICATES = [
+  {
+    title: 'placeholder name for the certificate',
+    date: '2024',
+    img: `url('Projects/placeholder.webp')`,
+    link: '',
+  },
+  {
+    title: 'placeholder name for the certificate',
+    date: '2024',
+    img: `url('Projects/placeholder.webp')`,
+    link: '',
+  },
+  {
+    title: 'placeholder name for the certificate',
+    date: '2024',
+    img: `url('Projects/placeholder.webp')`,
+    link: '',
+  }
+
+]
+
+
+---
+
+
+<!-- class="sm:flex-row  flex flex-col gap-10 mb-10 ml-7 transition-all" style="transition: 1500ms;" -->
+<!-- class="grid sm:grid-cols-2 w-[100%]  ml-6 transition-all" style="transition: 1500ms;" -->
+<!-- class="grid sm:grid-cols-1 w-[100%] hover:grid-cols-1 ml-6 transition-all" style="transition: 1500ms;" -->
+<article class="flex flex-col items-center gap-10 mb-10 ml-7 ">
+  {
+    CERTIFICATES.map(({title,date,img,link})=> (
+      <div class='h-[480px] w-[90%] my-5 bg-red-500 rounded-xl bg-center bg-cover 
+      hover:h-[550px]  hover:w-[100%] transition-all' style=`background-image: ${img}; transition: 600ms;`>
+      </div>
+
+    ))
+  }
+
+</article>

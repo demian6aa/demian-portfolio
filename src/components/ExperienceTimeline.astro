@@ -1,0 +1,31 @@
+---
+import ExperienceItem from "./ExperienceItem.astro"
+
+
+
+const EXPERIENCE = [
+  {
+    date: "NoDate 2024",
+    title: "Placeholder title for the component",
+    description: "placeholder description for the component, for example, Ive been working on this proyect for some time, and its working like blablabla for this target audience ",
+  },
+  {
+    date: "NoDate 2022",
+    title: "Placeholder title for the component",
+    description: "placeholder description for the component, for example, Ive been working on this proyect for some time, and its working like blablabla for this target audience ",
+    link:"http://localhost:4321/",
+  },
+]
+---
+
+
+<ol class="relative border-s border-gray-200 dark:border-gray-700 ml-6"> 
+  {
+    EXPERIENCE.map (experience => (
+      <li class="mb-10 ms-4">
+        <ExperienceItem {...experience} />
+      </li>
+    ))
+  }                 
+
+

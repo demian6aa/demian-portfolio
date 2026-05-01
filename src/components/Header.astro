@@ -1,0 +1,30 @@
+---
+import EngFlag from "../Icons/Flags/EngFlag.astro";
+import EspFlag from "../Icons/Flags/EspFlag.astro";
+
+const headerClass = 'text-lg md:text-xl font-bold ';
+---
+<script src="../JS/Langs.js"></script>
+<header class="fixed flex justify-center items-center h-headerHg w-full 
+ z-30">
+  <nav class="fixed flex flex-row justify-between items-center 
+    gap-x-4 lg:w-generalWidth lg:px-1 sm:px-20 px-5
+     w-full text-nowrap opacity-80  z-30">
+    <a href="#top" class={headerClass} id="start" data-section="TopMenu" data-value="start">Inicio</a>
+    <a href="#proyectos" class={headerClass} id="proyectsFlag" data-section="TopMenu" data-value="proyects">Proyectos</a>
+    <!-- <a href="#experiencia" class={headerClass}>Experiencia</a> -->
+
+    <a href="#sobreMi" class={headerClass} data-section="TopMenu" data-value="aboutMe">Sobre mi</a>
+    <a href="mailto:demian6a@gmail.com" class={headerClass} data-section="TopMenu" data-value="contact">Contacto</a>
+    <div id="flags" class="flex items-center h-headerHg w-auto">
+     <div id="flags-container" class="h-fit w-fit min-w-max sm:block sm:mt-0
+      flex flex-col mt-12">
+      <EngFlag />
+      <EspFlag />
+     </div>
+
+    </div>
+  </nav> 
+
+  <div class="bg-backgroundMain/5 blur-md backdrop-blur-2xl w-full h-[140px] relative -top-4"></div>
+</header>

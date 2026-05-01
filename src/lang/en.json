@@ -1,0 +1,62 @@
+{
+  "TopMenu":{
+    "start":"Start",
+    "proyects":"Projects",
+    "aboutMe":"About me",
+    "contact":"Contact"
+  },
+  "Welcome":{
+    "welcome":"Hello! I'm demian",
+    "aboutMe_Small":"Junior web developer currently specialising in backend development with PHP. Experience in front-end development and building functional web interfaces.",
+    "workable":""
+  },
+  "Projects":{
+    "Pr_Title":"Projects",
+
+    "prTitle_1":"MeTube",
+    "prDesc_1":"Developed a clone of YouTube’s main interface using HTML, CSS, and JavaScript, with a strong focus on responsive design and front-end layout structuring.",
+
+    "prTitle_2":"ReSize",
+    "prDesc_2":"Tool created to edit the size and proportions of an image, allowing it to be downloaded in a desired format with the applied changes. I created this web as a personal tool since I was always strugling finding a simple minimalist tool for this porpuse. "
+  },
+  "SmallProjects":{
+    "Smlpr_Title":"Small Projects",
+
+    "smprTL_1":"Wip",
+    "smprDesc_1":"Work in progress"
+  },
+  "Education":{
+    "Educ_Title":"Education",
+
+    "educWhen_1":"2023 - Present",
+    "educWhere_1":"IlernaFP Online",
+    "educTl_1":"Web development ",
+    "educDesc_1":"Advanced Technical Diploma in Web Development",
+
+    "educWhen_2":"2016 - 2022",
+    "educWhere_2":"UDIT",
+    "educTl_2":"Computer Engineering and Game Development",
+    "educDesc_2":"Degree in Computer Engineering and Video Game Development"
+  },
+  "AboutMe":{
+    "AboutMe_Title":"About Me",
+
+    "AboutMe_Desc_1":"Hello there!",
+    "AboutMe_Desc_2":"My name is", "AboutMe_Desc_3":"Demian",
+    "AboutMe_Desc_4":"I am a web development student with a background in ",
+    "AboutMe_Desc_5":"computer engineering and game development",
+    "AboutMe_Desc_6":"at ESDAC",
+    "AboutMe_Desc_7":"Currently focusing on backend with PHP and on building functional and secure web applications.",
+    "AboutMe_Desc_8":"Web Development ",
+    "AboutMe_Desc_9":"",
+    "AboutMe_Desc_10":"If you have any questions, feel free to contact me via email or LinkedIn, and if you’ve made it this far, thanks for your time! Hope we can work together at some point 😀"
+  },
+  "Footer":{
+    
+  },
+
+  "Others":{
+    "goto":"Go to"
+  }
+
+}

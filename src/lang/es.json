@@ -1,0 +1,62 @@
+{
+  "TopMenu":{
+    "start":"Inicio",
+    "proyects":"Proyectos",
+    "aboutMe":"Sobre mi",
+    "contact":"Contacto"
+  },
+  "Welcome":{
+    "welcome":"Buenas! soy demian",
+    "aboutMe_Small":" Desarrollador web junior en proceso de especialización en backend con PHP. Experiencia en frontend y construcción de interfaces web funcionales. ",
+    "workable":"Disponible para trabajar"
+  },
+  "Projects":{
+    "Pr_Title":"Proyectos",
+
+    "prTitle_1":"MeTube",
+    "prDesc_1":"Clon de la interfaz principal de YouTube desarrollado con HTML, CSS y JavaScript. Enfocado en diseño responsive y estructuración de layouts en frontend.",
+  
+    "prTitle_2":"ReSize",
+    "prDesc_2":"Herramienta para editar el tamaño y las proporciones de una imagen, permitiendo descargarla en el formato deseado con los cambios aplicados. Creé esta página por interés personal, ya que nunca encontraba una herramienta online rápida para realizar pequeños cambios en imágenes, así que decidí crearla yo mismo."
+  },
+  "SmallProjects":{
+    "Smlpr_Title":"Proyectos pequeños",
+
+    "smprTL_1":"Wip",
+    "smprDesc_1":"Work in progress"
+  },
+  "Education":{
+    "Educ_Title":"Educación",
+
+    "educWhen_1":"2023 - Actualidad",
+    "educWhere_1":"IlernaFP Online",
+    "educTl_1":"Desarrollo de aplicaciones web",
+    "educDesc_1":"Ciclo Formativo de Grado Superior",
+
+    "educWhen_2":"2016 - 2022",
+    "educWhere_2":"UDIT",
+    "educTl_2":" Ingeniería informatica y de videojuegos ",
+    "educDesc_2":"Grado propio en ingeniería informatica y desarrollo de videojuegos"
+  },
+  "AboutMe":{
+    "AboutMe_Title":"Sobre Mi",
+
+    "AboutMe_Desc_1":"Buenas!",
+    "AboutMe_Desc_2":"Mi nombre es", "AboutMe_Desc_3":"Demian",
+    "AboutMe_Desc_4":"Estudiante de desarrrollo web con formación en",
+    "AboutMe_Desc_5":"ingeniería informática y desarrollo de videojuegos",
+    "AboutMe_Desc_6":"en la ESDAC.",
+    "AboutMe_Desc_7":"Actualmente enfocado en backend con PHP y en la construcción de aplicaciones web funcionales y seguras.",
+    "AboutMe_Desc_8":"grado de desarrollo Web ",
+    "AboutMe_Desc_9":"",
+    "AboutMe_Desc_10":"Cualquier cuestión no dudes en ponerte en contacto conmigo por correo o Linkedin y si has llegado hasta aquí ¡Gracias por tu tiempo! Espero podamos trabajar juntos en algún momento 😀"
+
+  },
+  "Footer":{
+
+  },
+  "Others":{
+    "goto":"Ver"
+  }
+
+}

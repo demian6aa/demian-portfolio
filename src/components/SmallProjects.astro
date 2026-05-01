@@ -1,0 +1,114 @@
+---
+import GithubIcon from '../Icons/GithubIcon.astro';
+import GoTo from '../Icons/GoTo.astro';
+import SocialPill from '../Icons/SocialPill.astro';
+import {TAGS} from '../components/Constants.astro';
+
+const SMALLPROJECTS = [
+  {
+    title: 'placeholder name',
+    date: '2024',
+    description: 'this is a holding descripcion for the project',
+    img: `url('Projects/MeTube_Mock.webp')`,
+    back_img: `url('Projects/MeTube_Mock.webp')`,
+    link: `url('Projects/MeTube_Mock.webp')`,
+    github: `url('Projects/MeTube_Mock.webp')`,
+    tags: [TAGS.HTML,TAGS.CSS, TAGS.JavaScript]
+
+  }
+
+]
+
+
+const smallProyectSize = 'sm:w-[220px] sm:h-[320px] w-[155px] h-[225px]';
+
+let smallProjectNumber = 0;
+function SumSmallProjects(){
+  smallProjectNumber++;
+}
+---
+
+<style>
+
+  .container{
+
+  }.container:hover > .card{
+    cursor: pointer;
+    transform: rotateY(180deg);
+    
+  
+  }
+  
+  .card{
+    height: inherit; width: inherit;
+    transition: transform 1500ms;
+    transform-style: preserve-3d;
+  }
+  
+  .card-front,
+   .card-back {
+    height: inherit; width: inherit;
+    border-radius: 2rem;
+    box-shadow: 0 0 10px 5px rgba(210, 210, 210, 0.02);
+    position: absolute;
+    backface-visibility: hidden;
+  
+  }
+  .card-front{
+    background-size: auto;
+  }
+  
+  .card-back{
+    background-color: gray;
+    transform: rotateY(180deg);
+  }
+  
+</style>
+  
+
+<article class="grid grid-cols-2 md:grid-cols-3 gap-5 ml-6 ">
+  {
+    SMALLPROJECTS.map(({title,date,img,back_img,description,tags,link,github}) => {
+    SumSmallProjects();
+    return(
+      <div class=`container ${smallProyectSize}`>
+        <div class="card">
+          <div class="card-front flex flex-col sm:py-12 sm:px-6 py-5 px-2" style=`background-image: ${img}`>
+            <h3 class="sm:text-3xl text-base font-bold"
+            data-section="SmallProjects" data-value=`smprTL_${smallProjectNumber}` >
+              {title}</h3>
+            
+            <time class="mb-1 sm:text-sm text-xs font-normal leading-none text-gray-100/70">{date}</time>
+          </div>
+          <div class="card-back flex flex-col sm:py-8 sm:px-6 py-5 px-2" style=`background-image: ${back_img}`>
+            <p class="sm:text-lg sm:mb-3 text-sm text-pretty h-20"
+            data-section="SmallProjects" data-value=`smprDesc_${smallProjectNumber}`>
+              {description}</p>
+            <ul class="flex gap-3 mt-[8px]">
+              {tags.map (tag => (
+                <li class="flex flex-col text-center "><tag.icon class="sm:size-7 size-4"></tag.icon>{tag.class}</li>
+               ))
+              } 
+            </ul>
+            <ul>
+              <li class="flex flex-col -ml-2 mt-2">
+                <SocialPill href={link}>
+                  <GoTo class="size-4" />
+                  <span data-section="Others" data-value="goto">Ver</span>
+                </SocialPill>
+                <SocialPill href={github}>
+                  <GithubIcon class="size-4" />
+                  <span>Github</span>
+                </SocialPill>
+              </li> 
+            </ul> 
+          </div>
+        </div>
+      </div>
+    );
+    })
+  }
+
+
+
+</article>

@@ -1,0 +1,82 @@
+---
+import HTML from '../Icons/TechIcons/HTML_Icon.astro';
+import Tailwind from '../Icons/TechIcons/Tailwind_Icon.astro';
+import CSS from '../Icons/TechIcons/CSS_Icon.astro';
+import JavaScript from '../Icons/TechIcons/JavaScript_Icon.astro';	
+import AstroIcon from '../Icons/TechIcons/Astro_Icon.astro';
+import SQL from '../Icons/TechIcons/SQLIcon.astro';
+import MySql from '../Icons/TechIcons/MySqlIcon.astro';
+import CSharp from '../Icons/TechIcons/CSharpIcon.astro';
+import Unity from '../Icons/TechIcons/UnityIcon.astro';
+
+const TAGS = {
+  HTML: {
+    name: "HTML",
+    class: "",
+    icon: HTML,
+  },
+  CSS: {
+    name: "CSS",
+    class: "",
+    icon: CSS,
+  },
+  Tailwind: {
+    name: "Tailwind",
+    class: "",
+    icon: Tailwind,
+  },
+  Astro: {
+    name: "Astro",
+    class: "",
+    icon : AstroIcon,
+  },
+  JavaScript: {
+    name: "JS",
+    class: "",
+    icon : JavaScript,
+  },
+  SQL: {
+    name: "SQL",
+    class: "",
+    icon : SQL,
+  },
+  mySQL: {
+    name: "MySQL",
+    class: "",
+    icon : MySql,
+  },
+  Unity: {
+    name: "Unity",
+    class: "",
+    icon : Unity,
+  },
+  CSharp: {
+    name: "C#",
+    class: "",
+    icon : CSharp,
+  }
+}
+
+
+const TECHS = [
+  {
+    tags:[TAGS.HTML,TAGS.CSS, TAGS.JavaScript, TAGS.Tailwind,TAGS.Astro,TAGS.CSharp,TAGS.Unity,TAGS.SQL, TAGS.mySQL]
+  }
+]
+
+---
+
+{
+TECHS.map(({tags}) => (
+  <ul class="flex flex-wrap justify-around gap-x-3">
+    {tags.map (tag => (
+      <li class="flex flex-col text-center mt-5">
+        <tag.icon 
+          class="size-16 hover:scale-110">
+        </tag.icon>
+      {tag.class}</li>
+    ))}
+  </ul>
+))
+
+}

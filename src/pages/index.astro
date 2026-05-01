@@ -1,0 +1,122 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Badge from '../components/Badge.astro';
+import MainProfPic from '../components/MainProfPic.astro';
+import SocialPill from '../Icons/SocialPill.astro';
+import LinkedInIcon from '../Icons/LinkedInIcon.astro';
+import GithubIcon from '../Icons/GithubIcon.astro';
+import ExperienceTimeline from '../components/ExperienceTimeline.astro';
+import SectionContainer from '../components/SectionContainer.astro';
+import Footer from '../components/Footer.astro';
+import CodeIcon from '../Icons/CodeIcon.astro';
+import Projects from '../components/Projects.astro';
+import Education from '../components/Education.astro';
+import BookIcon from '../Icons/BookIcon.astro';
+import OpenBookIcon from '../Icons/OpenBookIcon.astro';
+import AboutMeIcon from '../Icons/AboutMeIcon.astro';
+import AboutMe from '../components/AboutMe.astro';
+import Tecnologies from '../components/Tecnologies.astro';
+import Mailto from '../components/Mailto.astro';
+import SmallProjects from '../components/SmallProjects.astro';
+import Briefcase from '../Icons/Briefcase.astro';
+import Certificados from '../components/Certificados.astro';
+
+const iconSize = 'size-8  -ml-4';
+const titleSize='text-4xl font-semibold mb-4 gap-x-2 flex items-center mt-20'
+---
+<Layout 
+title="Portfolio de Demian - Desarrollador y programador web y videojuegos"
+description="Portfolio CV orientado al contrato y muestra de proyectos de Demian A"
+>
+	<main class="px-4">
+
+		<SectionContainer id="presentacion" class="py-14 mt-80 pb-5 scroll-mt-headergMargin pl-5">
+
+
+			<h1 class="text-white font-bold text-4xl md:text-5xl flex flex-row gap-x-4 pb-6  sd:pr-0  pr-2 w-fit">
+				<div data-section="Welcome" data-value="welcome" class="flex items-end">Buenas! soy Demian</div>
+				<div class="flex justify-end mr-28 min-w-[20%]"><MainProfPic/></div>
+				<!-- <a href="https://www.linkedin.com/in/demianant/" target="_blank" class="flex items-center pt-1 md:pl-5 "
+				data-section="Welcome" data-value="workable">
+					<Badge>Disponible para trabajar</Badge>
+				</a> -->
+			</h1>
+			<h2 class="text-2xl opacity-80 text-pretty"
+			data-section="Welcome" data-value="aboutMe_Small">
+			Desarrollador web junior en proceso de especialización en backend con PHP.
+			Experiencia en frontend y construcción de interfaces web funcionales.
+			</h2>
+			<nav class="flex flex-wrap gap-x-1 mt-4 ">
+				<SocialPill href="https://www.linkedin.com/in/demianant/">
+					<LinkedInIcon class="size-6"/>
+					<span>Linkedin</span>
+				</SocialPill>
+				<SocialPill href="https://github.com/demian6aa">
+					<GithubIcon class="size-6" />
+					<span>Github</span>
+				</SocialPill>
+				<Mailto/>
+			</nav>
+			<SectionContainer SectionContainer id="Tecnologías" class="mb-20 scroll-mt-headergMargin mt-5">
+				<Tecnologies/>
+			</SectionContainer>
+		</SectionContainer>
+
+		<SectionContainer id="proyectos" class="mb-10 scroll-mt-headergMargin">
+			<h2 class={titleSize}>
+				<CodeIcon class={iconSize}/>
+				<div data-section="Projects" data-value="Pr_Title">Proyectos</div>
+			</h2>
+			<Projects/>
+
+			
+
+			<!-- HERE WILL BE GOING THE SMALL PROJECTS -->
+
+			<!-- <h2 class=`${titleSize} mt-16 mb-8`>
+				<CodeIcon class={iconSize}/>
+				<p data-section="SmallProjects" data-value="Smlpr_Title">Small projects</p>
+				
+			</h2>
+			<SmallProjects/>
+			 -->
+		</SectionContainer>
+
+		<SectionContainer id="educación" class="scroll-mt-headergMargin">
+			<h2 class={titleSize}>
+				<BookIcon class={iconSize} />
+				<p data-section="Education" data-value="Educ_Title">Educación</p>
+			</h2>
+			<Education />
+			<!-- <h2 class={titleSize}>
+				<OpenBookIcon class={iconSize} />Certificados
+			</h2>
+			<Certificados /> -->
+		</SectionContainer>
+
+		<SectionContainer id="sobreMi" class="scroll-mt-headergMargin">
+			<h2 class={titleSize}>
+				<AboutMeIcon class={iconSize} />
+				<p data-section="AboutMe" data-value="AboutMe_Title">Sobre Mi</p>
+			</h2>
+			<AboutMe/>
+		</SectionContainer>
+
+		<!-- <SectionContainer id="experiencia" class="scroll-mt-headergMargin">
+			<h2 class={titleSize}>
+				<Briefcase class={iconSize} />Experiencia Laboral
+			</h2>
+			<ExperienceTimeline />
+		</SectionContainer>	 -->
+
+
+
+		<SectionContainer class="">
+			<Footer></Footer>
+		</SectionContainer>
+	</main>
+
+	
+</Layout>
+
+

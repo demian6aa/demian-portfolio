@@ -1,0 +1,91 @@
+---
+import GithubIcon from '../Icons/GithubIcon.astro';
+import SocialPill from '../Icons/SocialPill.astro';
+import GoTo from '../Icons/GoTo.astro';
+
+import {TAGS} from '../components/Constants.astro';
+import { number } from 'astro/zod';
+
+
+
+const PROJECTS = [
+  {
+    title: "MeTube",
+    description: 
+      `Clon de la interfaz principal de YouTube desarrollado con HTML, CSS y JavaScript.
+      Enfocado en diseño responsive y estructuración de layouts en frontend.`
+    ,
+    link: "https://demian6aa.github.io/MeTube/MeTube.html",
+    github:"https://github.com/demian6aa/MeTube",
+    image: 'Projects/MeTube_Mock.webp',
+    tags:[TAGS.HTML,TAGS.CSS, TAGS.JavaScript]
+  },
+  // {
+  //   title: "ReSize",
+  //   description: `Herramienta para editar el tamaño y las proporciones de una imagen, 
+  //   permitiendo descargarla en el formato deseado con los cambios aplicados. 
+  //   Creé esta página por interés personal, ya que nunca encontraba una herramienta 
+  //   online rápida para realizar pequeños cambios en imágenes, 
+  //   así que decidí crearla yo mismo.`,
+  //   link: "https://demian6aa.github.io/MeTube/MeTube.html",
+  //   github:"https://github.com/demian6aa/MeTube",
+  //   image: 'Projects/MeTube_Mock.webp',
+  //   tags:[TAGS.HTML,TAGS.CSS, TAGS.JavaScript, TAGS.Astro, TAGS.Tailwind]
+  // },
+]
+
+let numberOfProjects = 0;
+
+function sumProjects(){
+  numberOfProjects++;
+}
+---
+
+
+{
+  PROJECTS.map(({github,link,image, title, description, tags}) => {
+  sumProjects();
+    return(
+    <article class="ml-6">
+      <h3 class="text-2xl font-semibold mb-3 mt-11" 
+      data-section="Projects" data-value=`prTitle_${numberOfProjects}` >
+        {title}
+      </h3>
+      <p class="text-lg text-white/70 text-pretty mb-3" 
+      data-section="Projects" data-value=`prDesc_${numberOfProjects}` >
+        {description}
+      </p>
+
+      <ul class="flex justify-between align-bottom mb-3">
+        <ul class="flex gap-3 mt-[8px]">
+          {tags.map (tag => (
+            <li class="flex flex-col text-center "><tag.icon class="size-10"></tag.icon>{tag.class}</li>
+          ))}
+        </ul>
+        <li class="flex">
+          <SocialPill href={link}>
+            <GoTo class="size-6" />
+            <span data-section="Others" data-value="goto">Ver</span>
+          </SocialPill>
+          <SocialPill href={github}>
+            <GithubIcon class="size-6" />
+            <span>Github</span>
+          </SocialPill>
+        </li>
+
+      </ul>
+
+
+      <img
+      class="rounded shadow-2xl shadow-white/10" 
+      src={image} 
+      alt={`Captura del proyecto ${image}`} />
+
+    </article>
+
+  );
+  })
+}
+
+
+

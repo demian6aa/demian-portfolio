@@ -1,0 +1,56 @@
+---
+import LinkedInIcon from "../Icons/LinkedInIcon.astro";
+import SocialPill from "../Icons/SocialPill.astro";
+import Mailto from "./Mailto.astro";
+import GithubIcon from '../Icons/GithubIcon.astro';
+
+const bigWord = "text-2xl font-bold"
+const boldWord = "";
+const coloredWord = "text-primary"
+---
+
+
+<article class="text-pretty flex flex-col gap-2 text-white/90 text-xl mb-6 ml-7">
+  <article class="text-2xl space-y-2 text-pretty">
+    <p>
+      <!-- <span class=`${bigWord}` data-section="AboutMe" data-value="AboutMe_Desc_1">Buenas!</span><br/> -->
+      <span data-section="AboutMe" data-value="AboutMe_Desc_2">Mi nombre es</span>
+      <span class=`${bigWord} text-primary` data-section="AboutMe" data-value="AboutMe_Desc_3">Demian</span>.
+    </p>
+    <p>
+      <span data-section="AboutMe" data-value="AboutMe_Desc_4">Estudiante de desarrrollo web con formación en </span>
+      <span class=`${bigWord}` data-section="AboutMe" data-value="AboutMe_Desc_5">ingeniería informática y desarrollo de videojuegos</span>
+      <span data-section="AboutMe" data-value="AboutMe_Desc_6">en la ESDAC.</span>
+    </p>
+    <p>
+      <span data-section="AboutMe" data-value="AboutMe_Desc_7">Actualmente enfocado en backend con PHP y en la construcción de aplicaciones web funcionales y seguras.</span>
+      <!-- <span class=`${bigWord}`  data-section="AboutMe" data-value="AboutMe_Desc_8" >
+        
+      </span>. -->
+    </p>
+    <!-- <p data-section="AboutMe" data-value="AboutMe_Desc_9">
+      
+      A nivel personal, soy una persona sociable que intenta crear un buen 
+      ambiente de trabajo en los equipos de los que forme parte, 
+      procurando conciliar todos los pequeños problemas que vayan surgiendo, 
+      lo cual me parece esencial para buscar 
+      la mejor solución posible en un proyecto.
+    </p> -->
+    <!-- <p data-section="AboutMe" data-value="AboutMe_Desc_10">
+      Cualquier cuestión no dudes en ponerte en contacto conmigo por correo o Linkedin y
+      si has llegado hasta aquí ¡Gracias por tu tiempo! Espero podamos trabajar juntos en algún momento 😀
+    </p> -->
+  </article>
+
+  <nav class="flex flex-wrap gap-x-1 mt-4 max-w-3xl">
+    <SocialPill href="https://www.linkedin.com/in/demianant/">
+      <LinkedInIcon class="size-6" />
+      <span>Linkedin</span>
+    </SocialPill>
+    <SocialPill href={'github'}>
+      <GithubIcon class="size-6" />
+      <span>Github</span>
+    </SocialPill>
+    <Mailto/>
+  </nav>
+</article>

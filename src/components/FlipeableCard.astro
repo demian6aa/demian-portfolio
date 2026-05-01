@@ -1,0 +1,61 @@
+---
+{Astro.props}
+---
+<style>
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  width: 350px;
+  height: 500px;
+}.container:hover > .card{
+  cursor: pointer;
+  transform: rotateY(180deg);
+
+}
+
+.card{
+  height: inherit; width: inherit;
+  transition: transform 1500ms;
+  transform-style: preserve-3d;
+}
+
+.card-front,
+ .card-back {
+  height: inherit; width: inherit;
+  border-radius: 2rem;
+  /* box-shadow: 0 0 5px 2px rgba(50, 50, 50, .25); */
+  box-shadow: 0 0 5px 2px rgba(144, 144, 144, 0.25);
+  position: absolute;
+  backface-visibility: hidden;
+
+}
+.card-front{
+  background-image: url('Projects/MeTube_Mock.webp');
+  background-size: auto;
+}
+
+.card-back{
+  background-color: gray;
+  transform: rotateY(180deg);
+}
+
+</style>
+
+
+
+<article>
+  <div class="container">
+    <div class="card">
+      <div class="card-front">
+        <h3>Card Title</h3>
+      </div>
+      <div class="card-back">
+        <h3>Back of the card</h3>
+        <p>aditional info about the card</p>
+      </div>
+    </div>
+  </div>
+</article>

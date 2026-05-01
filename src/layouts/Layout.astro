@@ -1,0 +1,70 @@
+---
+import Header from '../components/Header.astro';
+
+// FONTS //
+import '@fontsource-variable/onest';// Supports weights 100-900
+
+
+interface Props {
+	title: string;
+	description: string;
+}
+
+const { description,title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+	</head>
+	<body class="bg-neutral-900 mr-6">
+		<!-- BACKGROUND IMG -->
+		<div class="fixed top-0 z-[-2] h-screen w-screen bg-slate-900
+			bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(255,0,182,.3),rgba(255,255,255,0))]">
+		</div>
+
+
+
+
+		<Header />
+		<slot /> <!--con esto añadimos el index -->
+	</body>
+</html>
+
+
+
+<style is:global>
+	:root {
+		color-scheme: light dark;
+		font-family: 'Onest Variable',system-ui, sans-serif;
+		
+		/* Custom props */
+		--main-bg-color: #1d1d1d;
+		--main-accent-color: #d6ac39;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	body {
+		display: flex;
+		flex-direction: column; 
+
+		
+		height: 100vh;
+		
+		/* background: var(--main-bg-color); */
+		
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		html{
+			scrollbar-behavior: auto;
+		}
+	}
+</style>
