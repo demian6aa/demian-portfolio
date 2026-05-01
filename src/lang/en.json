@@ -43,13 +43,13 @@
 
     "AboutMe_Desc_1":"Hello there!",
     "AboutMe_Desc_2":"My name is", "AboutMe_Desc_3":"Demian",
-    "AboutMe_Desc_4":"I am a web development student with a background in ",
+    "AboutMe_Desc_4":"Web developer with a background in ",
     "AboutMe_Desc_5":"computer engineering and game development",
-    "AboutMe_Desc_6":"at ESDAC",
-    "AboutMe_Desc_7":"Currently focusing on backend with PHP and on building functional and secure web applications.",
-    "AboutMe_Desc_8":"Web Development ",
+    "AboutMe_Desc_6":"at ESDAC, currently completing a diploma in Web Application Development (DAW) at ILERNA.",
+    "AboutMe_Desc_7":"Focused on backend development with PHP and on building functional and secure web applications.",
+    "AboutMe_Desc_8":"",
     "AboutMe_Desc_9":"",
-    "AboutMe_Desc_10":"If you have any questions, feel free to contact me via email or LinkedIn, and if you’ve made it this far, thanks for your time! Hope we can work together at some point 😀"
+    "AboutMe_Desc_10":""
   },
   "Footer":{
     

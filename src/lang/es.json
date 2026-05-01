@@ -43,13 +43,13 @@
 
     "AboutMe_Desc_1":"Buenas!",
     "AboutMe_Desc_2":"Mi nombre es", "AboutMe_Desc_3":"Demian",
-    "AboutMe_Desc_4":"Estudiante de desarrrollo web con formación en",
+    "AboutMe_Desc_4":"Desarrollador web con formación en",
     "AboutMe_Desc_5":"ingeniería informática y desarrollo de videojuegos",
-    "AboutMe_Desc_6":"en la ESDAC.",
-    "AboutMe_Desc_7":"Actualmente enfocado en backend con PHP y en la construcción de aplicaciones web funcionales y seguras.",
-    "AboutMe_Desc_8":"grado de desarrollo Web ",
+    "AboutMe_Desc_6":"en ESDAC, actualmente finalizando el CFGS de Desarrollo de Aplicaciones Web (DAW) en ILERNA.",
+    "AboutMe_Desc_7":"Enfocado en backend con PHP y en la construcción de aplicaciones web funcionales y seguras.",
+    "AboutMe_Desc_8":"",
     "AboutMe_Desc_9":"",
-    "AboutMe_Desc_10":"Cualquier cuestión no dudes en ponerte en contacto conmigo por correo o Linkedin y si has llegado hasta aquí ¡Gracias por tu tiempo! Espero podamos trabajar juntos en algún momento 😀"
+    "AboutMe_Desc_10":""
 
   },
   "Footer":{
