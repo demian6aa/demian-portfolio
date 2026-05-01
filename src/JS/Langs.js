@@ -3,7 +3,7 @@ const textsToChange = document.querySelectorAll("[data-section]");
 
 const changeLanguage = async language =>{
   
-  const requestJson = await fetch(`src/lang/${language}.json`)
+  const requestJson = await fetch(`/lang/${language}.json`)
   const texts = await requestJson.json()
   for(const textToChange of textsToChange){
     const section = textToChange.dataset.section;
